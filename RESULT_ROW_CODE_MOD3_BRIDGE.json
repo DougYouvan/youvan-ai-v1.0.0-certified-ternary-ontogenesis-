@@ -1,0 +1,65 @@
+{
+  "exact6_multiplicity_by_final_column_order": {
+    "each_three_cycle_order_3": 27,
+    "each_transposition_order_2": 20,
+    "identity_order_1": 12
+  },
+  "exact6_residue_counts": {
+    "012": 12,
+    "021": 20,
+    "102": 20,
+    "120": 27,
+    "201": 27,
+    "210": 20
+  },
+  "identity": "row-code reduction modulo 3 equals the final ternary digit of each row, hence equals the final permutation column of a reversible table",
+  "integer_affine_plane": "x+y+z=39",
+  "mod3_reduction": "(x,y,z) |-> (x mod 3,y mod 3,z mod 3)",
+  "primary_seed_integer_row_codes": [
+    19,
+    17,
+    3
+  ],
+  "primary_seed_residue": [
+    1,
+    2,
+    0
+  ],
+  "primary_seed_residue_is_kernel_basis_vector": true,
+  "reason_zero_fiber": "39 mod 3 = 0",
+  "reversible_image_description": "the six permutations of (0,1,2) inside F_0",
+  "reversible_image_set": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "reversible_multiplicity_per_residue": 36,
+  "zero_fiber_size": 9
+}

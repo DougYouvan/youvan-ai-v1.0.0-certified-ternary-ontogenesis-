@@ -1,0 +1,779 @@
+{
+  "augmentation": "epsilon(a,b,c)=(a+b)+c in the seed-atlas-selected identity-0 group law",
+  "augmentation_homomorphism": true,
+  "augmentation_surjective": true,
+  "automorphisms_per_object": 9,
+  "carrier_group": "012/120/201",
+  "composition": "tau_b after tau_a = tau_(a+b)",
+  "connected_components": 1,
+  "construction_policy": "externally declared: form X^3, use componentwise selected group law, and define epsilon(a,b,c)=(a+b)+c",
+  "fiber_sizes": {
+    "0": 9,
+    "1": 9,
+    "2": 9
+  },
+  "fibers_as_kernel_torsors": {
+    "0": {
+      "elements": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "free": true,
+      "size": 9,
+      "transitive": true
+    },
+    "1": {
+      "elements": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "free": true,
+      "size": 9,
+      "transitive": true
+    },
+    "2": {
+      "elements": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "free": true,
+      "size": 9,
+      "transitive": true
+    }
+  },
+  "full_equivariant_equivalence_claim": "the nine translations from F_n to F_m are exactly all K-equivariant bijections of the constructed K-torsors",
+  "hom_sets": {
+    "0->0": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "0->1": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ]
+    ],
+    "0->2": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "1->0": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "1->1": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "1->2": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ]
+    ],
+    "2->0": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ]
+    ],
+    "2->1": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "2->2": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ]
+  },
+  "identity": "tau_(0,0,0)",
+  "inverse": "inverse(tau_a)=tau_(-a)",
+  "kernel": {
+    "basis_coordinate_certificate": [
+      {
+        "coordinates": [
+          0,
+          0
+        ],
+        "vector": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "coordinates": [
+          0,
+          1
+        ],
+        "vector": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "coordinates": [
+          0,
+          2
+        ],
+        "vector": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "coordinates": [
+          1,
+          1
+        ],
+        "vector": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "coordinates": [
+          1,
+          2
+        ],
+        "vector": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "coordinates": [
+          1,
+          0
+        ],
+        "vector": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "coordinates": [
+          2,
+          2
+        ],
+        "vector": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "coordinates": [
+          2,
+          0
+        ],
+        "vector": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "coordinates": [
+          2,
+          1
+        ],
+        "vector": [
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "basis_from_primary_seed_residue": [
+      1,
+      2,
+      0
+    ],
+    "element_order_counts": {
+      "1": 1,
+      "3": 8
+    },
+    "elements": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "post_verification_name": "C3 x C3",
+    "second_basis_selection_rule": "lexicographically first computed kernel vector outside the cyclic subgroup generated by the primary-seed residue",
+    "second_basis_vector": [
+      0,
+      1,
+      2
+    ],
+    "size": 9
+  },
+  "morphisms": 81,
+  "morphisms_per_ordered_object_pair": 9,
+  "objects": 3,
+  "ordinary_groupoid_equivalence": {
+    "automorphism_group_at_each_object": "C3 x C3",
+    "connected": true,
+    "equivalent_one_object_groupoid": "B(C3 x C3)",
+    "external_hott_interpretation": "a groupoid realization may be interpreted as a 1-type only after separately supplied HoTT/Rezk machinery"
+  },
+  "total_automorphisms": 27,
+  "vector_group_order": 27
+}

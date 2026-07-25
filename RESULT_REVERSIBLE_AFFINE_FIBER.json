@@ -1,0 +1,28 @@
+{
+  "affine_basepoint": [
+    13,
+    13,
+    13
+  ],
+  "affine_fiber_equation": "x+y+z=39",
+  "all_row_code_augmentations_equal": 39,
+  "carrier": [
+    0,
+    1,
+    2
+  ],
+  "gate_exact_order_counts": {
+    "1": 1,
+    "2": 63,
+    "3": 26,
+    "6": 126
+  },
+  "primary_seed": "201/122/010",
+  "primary_seed_gate_order": 6,
+  "primary_seed_row_codes": [
+    19,
+    17,
+    3
+  ],
+  "reversible_seed_count": 216
+}

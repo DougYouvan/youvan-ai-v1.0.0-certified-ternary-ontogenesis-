@@ -1,0 +1,517 @@
+{
+  "acting_group": "S3",
+  "acting_group_order": 6,
+  "automorphism_group_formula": "Aut(w) = Stab_S3(w)",
+  "components": [
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "001/122/210",
+        "020/102/211",
+        "102/211/020",
+        "110/021/202",
+        "202/110/021",
+        "210/001/122"
+      ],
+      "orbit_size": 6,
+      "representative": "001/122/210",
+      "representative_flat": "001122210",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "001/212/120",
+        "011/120/202",
+        "020/201/112",
+        "022/110/201",
+        "120/211/002",
+        "201/010/122"
+      ],
+      "orbit_size": 6,
+      "representative": "001/212/120",
+      "representative_flat": "001212120",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "001/222/110",
+        "020/202/111",
+        "111/020/202",
+        "122/211/000",
+        "211/000/122",
+        "222/110/001"
+      ],
+      "orbit_size": 6,
+      "representative": "001/222/110",
+      "representative_flat": "001222110",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "002/120/211",
+        "010/122/201",
+        "110/201/022",
+        "120/001/212",
+        "201/112/020",
+        "202/011/120"
+      ],
+      "orbit_size": 6,
+      "representative": "002/120/211",
+      "representative_flat": "002120211",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "002/210/121",
+        "010/221/102",
+        "021/100/212",
+        "021/112/200",
+        "101/210/022",
+        "220/011/102"
+      ],
+      "orbit_size": 6,
+      "representative": "002/210/121",
+      "representative_flat": "002210121",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "002/220/111",
+        "010/222/101",
+        "111/200/022",
+        "121/000/212",
+        "221/112/000",
+        "222/011/100"
+      ],
+      "orbit_size": 6,
+      "representative": "002/220/111",
+      "representative_flat": "002220111",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "011/102/220",
+        "022/101/210",
+        "100/212/021",
+        "102/010/221",
+        "200/021/112",
+        "210/121/002"
+      ],
+      "orbit_size": 6,
+      "representative": "011/102/220",
+      "representative_flat": "011102220",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "011/202/120",
+        "022/201/110",
+        "120/212/001",
+        "122/010/201",
+        "201/020/112",
+        "211/120/002"
+      ],
+      "orbit_size": 6,
+      "representative": "011/202/120",
+      "representative_flat": "011202120",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "011/220/102",
+        "021/200/112",
+        "021/212/100",
+        "022/210/101",
+        "121/210/002",
+        "221/010/102"
+      ],
+      "orbit_size": 6,
+      "representative": "011/220/102",
+      "representative_flat": "011220102",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "011/222/100",
+        "022/200/111",
+        "111/220/002",
+        "121/212/000",
+        "221/000/112",
+        "222/010/101"
+      ],
+      "orbit_size": 6,
+      "representative": "011/222/100",
+      "representative_flat": "011222100",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "012/100/221",
+        "012/121/200",
+        "100/221/012",
+        "101/012/220",
+        "200/012/121",
+        "220/101/012"
+      ],
+      "orbit_size": 6,
+      "representative": "012/100/221",
+      "representative_flat": "012100221",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "012/200/121",
+        "012/221/100",
+        "101/220/012",
+        "121/012/200",
+        "220/012/101",
+        "221/100/012"
+      ],
+      "orbit_size": 6,
+      "representative": "012/200/121",
+      "representative_flat": "012200121",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "C2",
+      "members": [
+        "012/220/101",
+        "121/200/012",
+        "221/012/100"
+      ],
+      "orbit_size": 3,
+      "representative": "012/220/101",
+      "representative_flat": "012220101",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "stabilizer_size": 2
+    },
+    {
+      "automorphism_group": "C2",
+      "members": [
+        "021/202/110",
+        "122/210/001",
+        "211/020/102"
+      ],
+      "orbit_size": 3,
+      "representative": "021/202/110",
+      "representative_flat": "021202110",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "stabilizer_size": 2
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "100/222/011",
+        "111/002/220",
+        "112/000/221",
+        "200/022/111",
+        "212/121/000",
+        "222/101/010"
+      ],
+      "orbit_size": 6,
+      "representative": "100/222/011",
+      "representative_flat": "100222011",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "101/022/210",
+        "102/221/010",
+        "112/021/200",
+        "210/002/121",
+        "212/100/021",
+        "220/102/011"
+      ],
+      "orbit_size": 6,
+      "representative": "101/022/210",
+      "representative_flat": "101022210",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "101/222/010",
+        "111/022/200",
+        "112/221/000",
+        "212/000/121",
+        "220/002/111",
+        "222/100/011"
+      ],
+      "orbit_size": 6,
+      "representative": "101/222/010",
+      "representative_flat": "101222010",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "102/020/211",
+        "110/202/021",
+        "122/001/210",
+        "202/021/110",
+        "210/122/001",
+        "211/102/020"
+      ],
+      "orbit_size": 6,
+      "representative": "102/020/211",
+      "representative_flat": "102020211",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "102/220/011",
+        "112/200/021",
+        "121/002/210",
+        "210/022/101",
+        "212/021/100",
+        "221/102/010"
+      ],
+      "orbit_size": 6,
+      "representative": "102/220/011",
+      "representative_flat": "102220011",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "110/022/201",
+        "112/201/020",
+        "120/002/211",
+        "201/122/010",
+        "202/120/011",
+        "212/001/120"
+      ],
+      "orbit_size": 6,
+      "representative": "110/022/201",
+      "representative_flat": "110022201",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "110/222/001",
+        "111/202/020",
+        "122/000/211",
+        "202/020/111",
+        "211/122/000",
+        "222/001/110"
+      ],
+      "orbit_size": 6,
+      "representative": "110/222/001",
+      "representative_flat": "110222001",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    },
+    {
+      "automorphism_group": "trivial",
+      "members": [
+        "112/020/201",
+        "120/202/011",
+        "122/201/010",
+        "201/022/110",
+        "211/002/120",
+        "212/120/001"
+      ],
+      "orbit_size": 6,
+      "representative": "112/020/201",
+      "representative_flat": "112020201",
+      "stabilizer": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "stabilizer_size": 1
+    }
+  ],
+  "components_with_automorphism_group_C2": 2,
+  "components_with_trivial_automorphism_group": 20,
+  "connected_components": 22,
+  "external_univalent_interpretation": {
+    "assumption": "a separately supplied univalent or Rezk completion of the ordinary action groupoid",
+    "conditional_identity_type_formula": "Id(iw,iw') ~= Hom(w,w')",
+    "conditional_loop_space_formula": "Omega(iw) ~= Aut(w)",
+    "status": "not constructed or proved by this Python release"
+  },
+  "finite_model_kind": "ordinary S3 action groupoid",
+  "hom_set_formula": "Hom(w,w') = {sigma in S3 | relabel(sigma,w)=w'}",
+  "morphism_witness_count_histogram_over_ordered_object_pairs": {
+    "0": 15138,
+    "1": 720,
+    "2": 18
+  },
+  "morphisms": 756,
+  "objects": 126,
+  "orbit_size_counts": {
+    "3": 2,
+    "6": 20
+  }
+}

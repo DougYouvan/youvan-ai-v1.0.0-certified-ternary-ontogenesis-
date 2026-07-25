@@ -1,0 +1,42 @@
+{
+  "files": {
+    "BINARY_ATLAS_LINEAGE_CERTIFICATE.json": {
+      "bytes": 3503587,
+      "sha256": "658b45c0ab7a1934ebb7c854dbc9b011d19d8298c7b083c4b8454fca78809099"
+    },
+    "FIG_TERNARY_FIBER_TRANSPORT.svg": {
+      "bytes": 3827,
+      "sha256": "619c235ff582e276a577205cb9f153f4f005b671b3b295e46fc7275abb67e49c"
+    },
+    "RESULT_EXACT6_CLASSIFICATION.json": {
+      "bytes": 43361,
+      "sha256": "5ea0b0ad4b8741192e2ae3b52d2e6cc4937b91b40d25d36549be6352a794b371"
+    },
+    "RESULT_REVERSIBLE_AFFINE_FIBER.json": {
+      "bytes": 417,
+      "sha256": "a8cb8d189682c7bebd2c56ede9968b95842efc044b3ef0e0a180afabbbceb5e3"
+    },
+    "RESULT_ROW_CODE_MOD3_BRIDGE.json": {
+      "bytes": 1160,
+      "sha256": "9e758122b6103958fe3223934f2cc63b32dbeb8f3b37df47edd7e7673baa2d6f"
+    },
+    "RESULT_SEED_CLOSURE.json": {
+      "bytes": 359,
+      "sha256": "aeab618aba21b9c2abffe824c28e032d4c9247a09dbaab2be5faeb428c5f87d0"
+    },
+    "RESULT_SEED_DERIVED_TERNARY_GROUP.json": {
+      "bytes": 2624,
+      "sha256": "e280cacbc1b44388031bd4d4f380ddf2faca4100893ac8757333e95cee0d3534"
+    },
+    "RESULT_TERNARY_FIBER_TRANSPORT_GROUPOID.json": {
+      "bytes": 9539,
+      "sha256": "8a414d7778503c21ee24391b80e3d0debc079115e4adb710fabaf4d86068df3b"
+    },
+    "RESULT_V077_RELABELING_GROUPOID.json": {
+      "bytes": 10518,
+      "sha256": "32c08938eb9fdc9b6f5f99dcc956195459c10efb1e351331e999e1b4f4ac23fe"
+    }
+  },
+  "manifest_excludes_itself": true,
+  "release": "youvan-ai-v1.0.0-certified-ternary-ontogenesis"
+}

@@ -1,0 +1,132 @@
+{
+  "file_count_excluding_manifest": 31,
+  "files": {
+    ".gitignore": {
+      "bytes": 44,
+      "sha256": "3c6c4427856faa684fb89a45be729e25169c8aa8e04d96e4188dda70c17e9b3e"
+    },
+    "ABOUT_AUTHOR.md": {
+      "bytes": 420,
+      "sha256": "0dcfafcd38e53f063e5d7c860bf3e6c9855acb6f4c66b7cfaf612065b84283c9"
+    },
+    "ASSUMPTIONS.json": {
+      "bytes": 3894,
+      "sha256": "cc01c04380fdb884a8c239d6948e054630f373b8afbd257f13897125e27f74b6"
+    },
+    "BINARY_ATLAS_LINEAGE_CERTIFICATE.json": {
+      "bytes": 3503587,
+      "sha256": "658b45c0ab7a1934ebb7c854dbc9b011d19d8298c7b083c4b8454fca78809099"
+    },
+    "CHANGELOG.md": {
+      "bytes": 5292,
+      "sha256": "c8fceef09435e82e529afe4fd0fb106467742651c1065130e76ac074b5a12fef"
+    },
+    "CITATION.cff": {
+      "bytes": 424,
+      "sha256": "873ff4238b80fd1ba82412ca2ed503a4466e74fbe51797ec058a2fdeb7ca7f9e"
+    },
+    "FIG_TERNARY_FIBER_TRANSPORT.svg": {
+      "bytes": 3827,
+      "sha256": "619c235ff582e276a577205cb9f153f4f005b671b3b295e46fc7275abb67e49c"
+    },
+    "FILES.txt": {
+      "bytes": 2324,
+      "sha256": "f5e1715e320d7007255338dbd318f005d33c7a796d5cd6cb31a11b14f1c753a0"
+    },
+    "HOTT_CLAIM_BOUNDARY.md": {
+      "bytes": 3495,
+      "sha256": "da76085a256a774af5ce469fc9926d0c9a6a6c396211b2c25d2ea99e70a1d1f7"
+    },
+    "LICENSE": {
+      "bytes": 1074,
+      "sha256": "15ae960dba3baa165f222c10ce308f4a4fdab78b5f19c805dbbf663c8f7586d3"
+    },
+    "PROJECT_COMPLETION.md": {
+      "bytes": 2966,
+      "sha256": "7af2ca7b4ab86ba7d070bf3ce61da8ec73f7870d5bb35b8025da794305b7a6b7"
+    },
+    "PROJECT_STATUS.json": {
+      "bytes": 1173,
+      "sha256": "97ef9ed243a7cfb18aa5f5dd911ae29941701f1b266c35671ee0eaadcf9b5f7e"
+    },
+    "README.md": {
+      "bytes": 7541,
+      "sha256": "a57cd0e17ea5c000d184b9ac5c3580346d3fc49a022bb0d65c2452e41cae1d39"
+    },
+    "REPOSITORY_LINEAGE.md": {
+      "bytes": 3904,
+      "sha256": "e563a1d1962c28098e4bea1c2ccead3cca87b0992ba9f615f132c98f92bc4579"
+    },
+    "RESULT_EXACT6_CLASSIFICATION.json": {
+      "bytes": 43361,
+      "sha256": "5ea0b0ad4b8741192e2ae3b52d2e6cc4937b91b40d25d36549be6352a794b371"
+    },
+    "RESULT_REVERSIBLE_AFFINE_FIBER.json": {
+      "bytes": 417,
+      "sha256": "a8cb8d189682c7bebd2c56ede9968b95842efc044b3ef0e0a180afabbbceb5e3"
+    },
+    "RESULT_ROW_CODE_MOD3_BRIDGE.json": {
+      "bytes": 1160,
+      "sha256": "9e758122b6103958fe3223934f2cc63b32dbeb8f3b37df47edd7e7673baa2d6f"
+    },
+    "RESULT_SEED_CLOSURE.json": {
+      "bytes": 359,
+      "sha256": "aeab618aba21b9c2abffe824c28e032d4c9247a09dbaab2be5faeb428c5f87d0"
+    },
+    "RESULT_SEED_DERIVED_TERNARY_GROUP.json": {
+      "bytes": 2624,
+      "sha256": "e280cacbc1b44388031bd4d4f380ddf2faca4100893ac8757333e95cee0d3534"
+    },
+    "RESULT_TERNARY_FIBER_TRANSPORT_GROUPOID.json": {
+      "bytes": 9539,
+      "sha256": "8a414d7778503c21ee24391b80e3d0debc079115e4adb710fabaf4d86068df3b"
+    },
+    "RESULT_V077_RELABELING_GROUPOID.json": {
+      "bytes": 10518,
+      "sha256": "32c08938eb9fdc9b6f5f99dcc956195459c10efb1e351331e999e1b4f4ac23fe"
+    },
+    "RUN_MANIFEST.json": {
+      "bytes": 1521,
+      "sha256": "563fed2ef9f05f2b6d2e32058d3446dc8c8f3dea9a53d5d244daeed0dd87374e"
+    },
+    "RUN_WINDOWS.bat": {
+      "bytes": 1650,
+      "sha256": "228d5851280dffd5e2745557aa24b522b1ced94bce95c0737a9fd68d8bb1ab3e"
+    },
+    "THEOREM_CONDITIONAL_UNIVALENT_TORSOR_COMPLETION.md": {
+      "bytes": 1174,
+      "sha256": "d8acefdfd966fb69bf07f06dcc8d04afb0723a758c3de81fc707a6457c67b5eb"
+    },
+    "THEOREM_FINITE_AFFINE_FIBER_TRANSPORT.md": {
+      "bytes": 1737,
+      "sha256": "3f2c7bad10e187733398c504b6ee75f5eb9b94b67fdf156146421cb956d85f65"
+    },
+    "THEOREM_ROW_CODE_MOD3_BRIDGE.md": {
+      "bytes": 1394,
+      "sha256": "d70dcd35a698739ced6cb75ff8a133bd21fb6383e986b52160ce06798356d3f9"
+    },
+    "THEOREM_SEED_DERIVED_TERNARY_GROUP.md": {
+      "bytes": 1334,
+      "sha256": "0c1670e013952db39b63aadb2570506cc0e360533fbba26dea03defc61360714"
+    },
+    "audit.py": {
+      "bytes": 422,
+      "sha256": "5c7050d6acfa9a65744f5ecfcf36bf2f42fd1ace3c8467b6b66623a3552484fd"
+    },
+    "independent_verifier.py": {
+      "bytes": 40014,
+      "sha256": "0200bd0952a05ccdc1d795478b2171b96dcb0d450fb8e8a058fe25bbd5d5e00e"
+    },
+    "seed_transport.py": {
+      "bytes": 37455,
+      "sha256": "a6716cb9bcd47a5b9bb6b5b176ba84e317b9170499e8ebfad4198651ab17c217"
+    },
+    "test_release.py": {
+      "bytes": 7111,
+      "sha256": "3d2eedb9a9051efd792b9907e7f6b4742eeebf52bcc1f7d1c4b0c7151ad984d4"
+    }
+  },
+  "layout": "flat root",
+  "manifest_excludes_itself": true,
+  "release": "youvan-ai-v1.0.0-certified-ternary-ontogenesis"
+}

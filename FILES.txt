@@ -1,0 +1,31 @@
+ABOUT_AUTHOR.md — reusable author summary
+ASSUMPTIONS.json — machine-readable seed scope, external grammar, claim boundary, and capstone policy
+BINARY_ATLAS_LINEAGE_CERTIFICATE.json — all 19,683 table lineages
+CHANGELOG.md — release history and final v1.0.0 changes
+CITATION.cff — citation metadata for the capstone
+FIG_TERNARY_FIBER_TRANSPORT.svg — result-derived theorem diagram
+HOTT_CLAIM_BOUNDARY.md — ordinary groupoid result versus external HoTT completion
+LICENSE — MIT software license
+PROJECT_COMPLETION.md — final declaration, nonclaims, maintenance policy, and successor boundary
+PROJECT_STATUS.json — machine-readable completed-project status
+README.md — capstone overview, certified results, and run instructions
+RELEASE_MANIFEST.json — exact flat-root byte counts and SHA-256 hashes
+REPOSITORY_LINEAGE.md — archival map of the sixteen predecessors and this capstone
+RESULT_EXACT6_CLASSIFICATION.json — inherited 126-object exact-six classification
+RESULT_REVERSIBLE_AFFINE_FIBER.json — inherited 216-point affine-plane theorem
+RESULT_ROW_CODE_MOD3_BRIDGE.json — reduction from x+y+z=39 into the ternary zero fiber
+RESULT_SEED_CLOSURE.json — complete primary-seed closure and minimum-depth counts
+RESULT_SEED_DERIVED_TERNARY_GROUP.json — exhaustive group-law selection and lineages
+RESULT_TERNARY_FIBER_TRANSPORT_GROUPOID.json — fibers, kernel, torsors, and 81 transports
+RESULT_V077_RELABELING_GROUPOID.json — inherited 22-component S3 action groupoid
+RUN_MANIFEST.json — exact generated-output hashes
+RUN_WINDOWS.bat — verifies frozen package, regenerates, and verifies fresh results
+THEOREM_FINITE_AFFINE_FIBER_TRANSPORT.md — finite transport theorem and provenance boundary
+THEOREM_ROW_CODE_MOD3_BRIDGE.md — planar-to-finite bridge theorem
+THEOREM_SEED_DERIVED_TERNARY_GROUP.md — seed-atlas group-law selection theorem
+THEOREM_CONDITIONAL_UNIVALENT_TORSOR_COMPLETION.md — ordinary hom-sets and conditional external univalent completion
+audit.py — audit command wrapper
+independent_verifier.py — independent canonical semantic verifier
+seed_transport.py — frozen mathematical engine
+test_release.py — integration, nine semantic/lineage mutations, and four release-hardening rejections
+.gitignore — excludes runtime outputs and Python cache files

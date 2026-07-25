@@ -1,0 +1,25 @@
+{
+  "complete_binary_atlas": true,
+  "cumulative_counts_depth_0_through_5": [
+    2,
+    6,
+    38,
+    1256,
+    19681,
+    19683
+  ],
+  "generators": [
+    "x",
+    "y"
+  ],
+  "new_counts_depth_0_through_5": [
+    2,
+    4,
+    32,
+    1218,
+    18425,
+    2
+  ],
+  "primary_seed": "201/122/010",
+  "recurrence": "T(d+1)=T(d) union {w(f,g): f,g in T(d)}"
+}

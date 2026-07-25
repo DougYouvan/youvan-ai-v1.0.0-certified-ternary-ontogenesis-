@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+<rect width="1400" height="820" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333"/></marker></defs>
+<text x="700" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold">Audit-Hardened Ternary Fiber Transport Groupoid</text>
+<text x="700" y="92" text-anchor="middle" font-family="Arial" font-size="20">3 fiber objects · 9 transports per ordered pair · 81 morphisms · 9 loops per object (C3 x C3)</text>
+<line x1="350" y1="270" x2="645" y2="270" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/><line x1="650" y1="300" x2="355" y2="300" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="755" y1="270" x2="1050" y2="270" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/><line x1="1050" y1="300" x2="755" y2="300" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 335 210 C 500 100, 900 100, 1065 210" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/><path d="M 1065 350 C 900 470, 500 470, 335 350" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="280" cy="285" r="105" fill="#e9f2ff" stroke="#315f9c" stroke-width="4"/><circle cx="700" cy="285" r="105" fill="#eaf8ed" stroke="#3a7d44" stroke-width="4"/><circle cx="1120" cy="285" r="105" fill="#f3ebfb" stroke="#76529c" stroke-width="4"/>
+<text x="280" y="273" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold">F₀</text><text x="280" y="310" text-anchor="middle" font-family="Arial" font-size="20">9 points</text><text x="280" y="338" text-anchor="middle" font-family="Arial" font-size="18">K-torsor</text>
+<text x="700" y="273" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold">F₁</text><text x="700" y="310" text-anchor="middle" font-family="Arial" font-size="20">9 points</text><text x="700" y="338" text-anchor="middle" font-family="Arial" font-size="18">K-torsor</text>
+<text x="1120" y="273" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold">F₂</text><text x="1120" y="310" text-anchor="middle" font-family="Arial" font-size="20">9 points</text><text x="1120" y="338" text-anchor="middle" font-family="Arial" font-size="18">K-torsor</text>
+<text x="490" y="252" text-anchor="middle" font-family="Arial" font-size="18">9 translations each way</text><text x="910" y="252" text-anchor="middle" font-family="Arial" font-size="18">9 translations each way</text>
+<text x="700" y="150" text-anchor="middle" font-family="Arial" font-size="18">9 translations each way</text>
+<rect x="150" y="500" width="1100" height="235" rx="24" fill="#fafafa" stroke="#666" stroke-width="2"/>
+<text x="700" y="545" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold">Bridge from the v0.77.0 row-code plane</text>
+<text x="700" y="590" text-anchor="middle" font-family="Arial" font-size="23">x + y + z = 39  →  reduction modulo 3  →  F₀</text>
+<text x="700" y="630" text-anchor="middle" font-family="Arial" font-size="20">216 reversible tables map uniformly onto 6 residues: 36 each.</text>
+<text x="700" y="665" text-anchor="middle" font-family="Arial" font-size="20">Exact-six multiplicities: identity 12; each transposition 20; each 3-cycle 27.</text>
+<text x="700" y="704" text-anchor="middle" font-family="Arial" font-size="20">201/122/010: (19,17,3) mod 3 = (1,2,0); deterministic second basis vector = (0,1,2).</text>
+<text x="700" y="785" text-anchor="middle" font-family="Arial" font-size="17">The computed ordinary groupoid is equivalent to B(C3 x C3); univalence remains an external HoTT interpretation.</text>
+</svg>

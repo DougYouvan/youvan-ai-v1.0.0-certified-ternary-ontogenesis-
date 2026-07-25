@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Youvan.ai v1.0.0 — Certified Ternary Ontogenesis"
+message: "Please cite this final capstone software release using the metadata in this file."
+type: software
+authors:
+  - family-names: Youvan
+    given-names: Douglas C.
+version: 1.0.0
+date-released: 2026-07-25
+license: MIT
+repository-code: "https://github.com/DougYouvan/youvan-ai-v1.0.0-certified-ternary-ontogenesis"
+url: "https://youvan.ai"
